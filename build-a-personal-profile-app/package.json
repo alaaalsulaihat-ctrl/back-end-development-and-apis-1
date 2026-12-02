@@ -1,0 +1,9 @@
+{
+  "name": "personal-profile-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "type": "commonjs",
+  "main": "index.js"
+}
